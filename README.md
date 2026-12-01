@@ -57,6 +57,7 @@ Each file includes a `Solution` class with recursive and memoized approaches.
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1872-stone-game-viii) |
@@ -129,6 +130,7 @@ Each file includes a `Solution` class with recursive and memoized approaches.
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -137,11 +139,13 @@ Each file includes a `Solution` class with recursive and memoized approaches.
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Dynamic Programming
 |  |
@@ -318,4 +322,20 @@ Each file includes a `Solution` class with recursive and memoized approaches.
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/gubbysbyte/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
